@@ -1,0 +1,17 @@
+{
+  "name": "fu-music-extension-singer-metadata",
+  "private": true,
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node --test tests/singer.test.cjs",
+    "test:live": "node tests/live.cjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "tar": "7.5.22"
+  }
+}
